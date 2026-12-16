@@ -7,7 +7,7 @@ image: "/images/blog/klanttevredenheid-meten-reparatiebedrijf-kpis.jpg"
 authorSlug: "tim-van-der-lee"
 tags: ["Klanttevredenheid", "KPI"]
 cluster: "automatisering"
-updated: "2026-12-04"
+updated: "2026-12-16"
 ---
 
 Klanttevredenheid meet je als reparatiebedrijf met vier cijfers die je elke maand uit je eigen werk haalt: de aanbevelingsscore (NPS), het aandeel klussen dat in één bezoek klaar is, je reactietijd op nieuwe aanvragen en het tempo waarin nieuwe Google-reviews binnenkomen. Samen laten ze zien of klanten terugkomen en je doorgeven, maanden voordat je het aan de agenda merkt. Een enquêtetool heb je er niet voor nodig: een WhatsApp-bericht na de klus, een vinkje op de werkbon en een spreadsheet met 4 rijen zijn genoeg.
@@ -15,12 +15,14 @@ Klanttevredenheid meet je als reparatiebedrijf met vier cijfers die je elke maan
 **In het kort:**
 
 - NPS: één vraag van 0 tot 10, 2 dagen na de klus. De score is het percentage promotors (9 of 10) min het percentage criticasters (0 tot en met 6).
-- First-time-fix: klussen die in één bezoek klaar zijn, gedeeld door alle klussen. IBM noemt een gemiddelde rond de 80%.
+- First-time-fix: klussen die in één bezoek klaar zijn, gedeeld door alle klussen.
 - Reactietijd: de mediaan in minuten, apart voor werktijd en voor avond en weekend.
-- Reviewtempo: nieuwe Google-reviews per maand. In het onderzoek van BrightLocal uit 2026 kijkt 74% van de Amerikaanse consumenten alleen naar reviews van de laatste drie maanden.
+- Reviewtempo: nieuwe Google-reviews per maand.
 - Je werkt het één keer per maand bij, op één A4.
 
 ## Waarom geen klachten nog geen tevreden klanten betekent
+
+![Waarom geen klachten nog geen tevreden klanten betekent](/images/blog/klanttevredenheid-meten-reparatiebedrijf-kpis-2.jpg)
 
 Een ontevreden klant belt je zelden om te klagen. Bij de volgende kapotte vaatwasser zoekt hij gewoon een ander nummer op. Dat merk je pas als het rustiger wordt in de planning, en dan ligt de oorzaak al een paar maanden achter je. De signalen die je wel ziet, zoals een vriendelijk woord bij het afrekenen of een gemiddelde van 4,7 sterren, lopen achter op wat er in je klantenbestand gebeurt.
 
@@ -30,7 +32,7 @@ Service meten draait daarom om cijfers die vroeg bewegen en die je zelf kunt tel
 
 ## KPI 1: de aanbevelingsscore (NPS) met één WhatsApp-vraag
 
-De Net Promoter Score stelt één vraag: hoe waarschijnlijk is het dat je ons aanraadt aan een vriend of collega, op een schaal van 0 tot 10? Bain & Company deelt de antwoorden op zijn NPS-pagina in drie groepen: promotors (9 of 10), passieven (7 of 8) en criticasters (0 tot en met 6). Volgens Bain zijn promotors in de meeste bedrijven goed voor meer dan 80% van de doorverwijzingen. Voor een reparatiebedrijf dat draait op mond-tot-mondreclame is dat de groep die je wilt laten groeien.
+De Net Promoter Score stelt één vraag: hoe waarschijnlijk is het dat je ons aanraadt aan een vriend of collega, op een schaal van 0 tot 10? Bain & Company deelt de antwoorden op zijn NPS-pagina in drie groepen: promotors (9 of 10), passieven (7 of 8) en criticasters (0 tot en met 6).
 
 ### Zo reken je de score uit
 
@@ -42,7 +44,7 @@ Stuur de vraag 2 dagen na de klus via WhatsApp. Dan heeft de klant het apparaat 
 
 ### Wat je doet met een 6 of lager
 
-Een criticaster is nog geen verloren klant, zeker niet als je binnen 1 werkdag terugbelt. Vraag wat er misging en zet het antwoord op de klantkaart, zodat je collega het ook ziet als die klant weer belt. In een [crm voor reparatiebedrijven](/crm) staat zo'n antwoord bij het apparaat en de klus, en zie je na 3 maanden of dezelfde oorzaak terugkomt, zoals een gemiste afspraak of een apparaat dat na 2 weken weer stuk ging.
+Een criticaster is nog geen verloren klant, zeker niet als je binnen 1 werkdag terugbelt. Vraag wat er misging en zet het antwoord op de klantkaart, zodat je collega het ook ziet als die klant weer belt. In een [CRM voor reparatiebedrijven](/crm) staat zo'n antwoord bij het apparaat en de klus, en zie je na 3 maanden of dezelfde oorzaak terugkomt, zoals een gemiste afspraak of een apparaat dat na 2 weken weer stuk ging.
 
 Kijk vooral naar de richting. Een score die 3 maanden op rij zakt, zegt meer dan het verschil tussen +35 en +40 in één maand. Stel dat je 40 antwoorden per maand krijgt: één klant die van passief naar promotor gaat, tilt je score dan al 2,5 punt op.
 
@@ -50,7 +52,7 @@ Kijk vooral naar de richting. Een score die 3 maanden op rij zakt, zegt meer dan
 
 De first-time-fix rate is het aandeel klussen dat in het eerste bezoek klaar is, zonder tweede rit, nabesteld onderdeel of hulp van buiten. Hier komen klanttevredenheid en marge samen: een tweede rit kost jou al snel een uur, en de klant nog een dag zonder wasmachine.
 
-IBM noemt een gemiddelde rond de 80%: 1 op de 5 klussen lukt dan niet in één bezoek. Bedrijven met een smal of al jaren ingespeeld werkterrein halen volgens IBM 89% tot 98%. Een veelgeciteerd onderzoek van Aberdeen Group, waar IBM naar verwijst, vond dat een score onder de 70% het klantbehoud en de klanttevredenheid schaadde.
+Noteer per soort apparaat hoeveel bezoeken je in één keer afrondt. Een ploeg die vaker oudere apparaten aanneemt kan meer tweede bezoeken hebben. Kijk eerst of de samenstelling van je klussen veranderde voordat je het cijfer aan een monteur toeschrijft.
 
 ### Zo tel je het op je werkbon
 
@@ -87,36 +89,40 @@ Een klant die belt of zijn koffiemachine al klaar is, is geen ramp, maar wel een
 
 ## KPI 4: reviewtempo op Google
 
-Je totaal aantal reviews is een uitkomst. Wat je meet, is hoeveel nieuwe reviews er per maand bijkomen en hoeveel daarvan 4 of 5 sterren hebben. Klanten letten op versheid: in het consumentenonderzoek van BrightLocal uit 2026, onder 1.002 Amerikaanse volwassenen, kijkt 74% alleen naar reviews van de laatste drie maanden. In hetzelfde onderzoek kiest 47% geen bedrijf met minder dan 20 reviews.
+Je totaal aantal reviews is een uitkomst. Wat je meet, is hoeveel nieuwe reviews er per maand bijkomen en hoeveel daarvan 4 of 5 sterren hebben.
 
 ### Vraag het iedereen, niet alleen de tevreden klant
 
-Hier zit een valkuil als je al een NPS-vraag stuurt. Het ligt voor de hand om de reviewlink alleen te sturen naar wie een 9 of 10 gaf. Google verbiedt dat: bedrijven mogen negatieve reviews niet ontmoedigen en niet selectief om positieve reviews vragen. Een korting of cadeautje in ruil voor een review mag ook niet; zulke reviews haalt Google van Maps. Stuur dus elke klant na de klus dezelfde vraag met de link erbij, en gebruik de NPS-antwoorden alleen om zelf van te leren.
+Hier zit een valkuil als je al een NPS-vraag stuurt. Het ligt voor de hand om de reviewlink alleen te sturen naar wie een 9 of 10 gaf. Volgens [het beleid van Google Maps](https://support.google.com/contributionpolicy/answer/7400114) is dat niet toegestaan: bedrijven mogen negatieve reviews niet ontmoedigen en niet selectief om positieve reviews vragen. Een korting of cadeautje in ruil voor een review mag ook niet; zulke reviews haalt Google van Maps. Stuur dus elke klant na de klus dezelfde vraag met de link erbij, en gebruik de NPS-antwoorden alleen om zelf van te leren.
 
 ### Rekenvoorbeeld: wat een vaste vraag na de klus oplevert
 
-Stel: je doet 60 klussen per maand en stuurt na elke klus een dag later een WhatsApp met je reviewlink. Schrijft 1 op de 10 klanten een review, dan komen er 6 per maand bij, 18 per kwartaal. Zo heb je in elke periode van drie maanden verse reviews staan voor de klant die alleen naar de laatste drie maanden kijkt.
+Stel: je doet 60 klussen per maand en stuurt na elke klus een dag later een WhatsApp met je reviewlink. Schrijft 1 op de 10 klanten een review, dan komen er 6 per maand bij, 18 per kwartaal. Zo zie je op hoeveel reviews je huidige ritme ongeveer uitkomt.
 
-Met [reviews automatisch verzamelen](/reviews) gaat die vraag na elke klus de deur uit zonder dat jij eraan denkt. Het antwoord op elke review hoort er ook bij: BrightLocal vond dat 81% van de consumenten binnen een week een reactie van de eigenaar verwacht.
+Met [reviews automatisch verzamelen](/reviews) gaat die vraag na elke klus de deur uit zonder dat jij eraan denkt. Lees de opmerkingen erbij. Een terugkerend probleem met communicatie verdient aandacht, ook als het totale aantal sterren gelijk blijft.
 
 ## De vier cijfers op één maandblad
-
-![De vier cijfers op één maandblad](/images/blog/klanttevredenheid-meten-reparatiebedrijf-kpis-2.jpg)
 
 Een dashboard bouwen hoeft niet. Een A4 of een spreadsheet met 4 rijen is genoeg:
 
 | KPI | Zo tel je | Let op bij |
 |---|---|---|
 | NPS | promotors min criticasters | 3 maanden lager |
-| First-time-fix | klaar in 1 bezoek / totaal | onder de 70% |
+| First-time-fix | klaar in 1 bezoek / totaal | daalt bij hetzelfde type werk |
 | Reactietijd | mediaan in minuten | 2 maanden hoger |
 | Reviewtempo | nieuwe reviews per maand | een maand zonder |
 
 Werk het bij op de eerste werkdag van de maand. Je neemt 4 getallen over uit je werkbonnen, je WhatsApp en je Google-profiel. Staan de NPS-antwoorden en werkbonnen al in één systeem, dan telt dat systeem ze voor je op.
 
+## Zet de aantallen naast de percentages
+
+Stel dat in november 8 klanten antwoorden en in december 20. Op 8 antwoorden verschuift één klant je score al ruim 12 punten, op 20 nog 5. Schrijf daarom bij de aanbevelingsscore altijd op hoeveel klanten je het vroeg en hoeveel er antwoordden. Als je in november alleen mensen na een huisbezoek een bericht stuurde en in december ook klanten die hun apparaat kwamen ophalen, veranderde je meetgroep. Vergelijk in dat geval eerst de huisbezoeken onderling.
+
+Doe hetzelfde bij de werkbonnen. Twee bezoeken voor dezelfde storing aan een koffiemachine tel je als één klus; twee verschillende storingen blijven twee klussen. Spreek af welk werkbonnummer de tweede rit bij het eerste bezoek houdt. Zo kan een collega de telling herhalen en kom je bij dezelfde uitkomst.
+
 ## Welke combinaties om actie vragen
 
-Eén slecht cijfer is één slechte maand. Twee cijfers die samen bewegen, wijzen een oorzaak aan:
+Eén slecht cijfer is één slechte maand. Twee cijfers die samen bewegen, geven je een plek om verder te kijken:
 
 - **NPS daalt en reactietijd stijgt:** je bent trager geworden en klanten merken het. Begin bij de belrondes en de avonden.
 - **Lage first-time-fix en veel statusvragen:** de intake mist informatie, klussen lopen uit en klanten weten niet waar ze aan toe zijn. Begin bij de 4 intakevragen.
