@@ -1,7 +1,7 @@
 {
  "administratie-reparatiebedrijf-slim-regelen": {
-  "lastmod": "2026-11-12T19:35:05+01:00",
-  "sha256": "6e8e943f8baf63634e0164b3ce1d990d9a9b2176a5757ab79d6995adb422b389"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "561dafad375fa55ed4da6ed9dc62f70d8b585aebdd2e92e5495762536a68fab7"
  },
  "ai-routing-spoed-standaard-reparatiebedrijf": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -11,25 +11,45 @@
   "lastmod": "2026-11-12T19:35:05+01:00",
   "sha256": "753ac7fff3a8379acc7373d738235931476434306c9935c48ab5c4bf086e0e58"
  },
+ "akkoord-reparatieprijs-whatsapp": {
+  "lastmod": "2026-12-18T01:01:39+01:00",
+  "sha256": "fcaa26b718f401cb4c3d414185e2436b086d51f80c9850369655cedf101b7fdc"
+ },
  "avg-klant-apparaat-fotos-reparatiebedrijf": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "51ec2364a194d5da29e567cad63bd5c84e293b8ba6b706efe7d5f440d34c9366"
+ },
+ "bedrijfskleding-reparatiebedrijf-uitstraling-monteur": {
+  "lastmod": "2026-12-16T04:48:11+01:00",
+  "sha256": "8deed2570614ee552afb5a86835ce611db40e70cf058500c8632d65e8c9d4da1"
  },
  "bedrijfssoftware-overstappen-reparatiebedrijf": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "3b3cffaccbb9e15483a648266d8dca06246470a9a1d96708731a6d2b9de045f4"
  },
  "beste-software-voor-reparatiebedrijven-2026": {
-  "lastmod": "2026-11-15T16:15:06+01:00",
-  "sha256": "4c6a28f2104e97bc42ea2f449f5a417a490b2fe4a977dea935bdfd6aac6b12fd"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "53d5ac573db1b346cae8bc7a7e92e6d19f683c12c69ebb6fab934396af35c5e2"
  },
  "branding-reparatiebedrijf": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "374e67531a85ddfe07d9b6969eb26c52b571b83228a51e954346451fcdc51271"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "8daf354e759352d14b5f203b4969f7ddce9c9f36da4c2caef7157b154acd2126"
  },
  "buurtwerk-activeren-als-reparatiebedrijf-lokale-klussen": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "8679ee726d4e2d4620f72bc8b4d7c966efdf6dd916706c619c603d43acd77e07"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "bc569f7d1b11dc92c18af22912cf4c1b51f27e3f6091f30f785522720d867e28"
+ },
+ "chatbot-apparaat-type-herkennen-merk-model": {
+  "lastmod": "2026-11-30T02:27:21+01:00",
+  "sha256": "60af5d671df279855137851d2d773df0cb8110e1d6b7642d5260d0e473a92f0c"
+ },
+ "chatbot-kosten-indicatie-reparatie": {
+  "lastmod": "2026-12-23T02:27:47+01:00",
+  "sha256": "32be4a760101fcdee92e81758dc5147375f0a6c651edd6cb366021a7f6db2b2e"
+ },
+ "chatbot-onderdelen-levertijd-reparatie": {
+  "lastmod": "2026-12-07T02:41:04+01:00",
+  "sha256": "7a2cdafea2a35e0f49b97c9bd6673e6f06784198540f026ec2f238ed5f31697c"
  },
  "chatbot-trainen-reparatiebedrijf-data": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -51,6 +71,10 @@
   "lastmod": "2026-11-12T17:12:01+01:00",
   "sha256": "e771b6a44ebfae68c44de3c388ed083cb4c04112c10b4402643049c2d7c44f23"
  },
+ "diensten-indelen-reparatiebedrijf-apparaat-categorie": {
+  "lastmod": "2026-11-26T18:39:17+01:00",
+  "sha256": "0b0b4c49915d67e068f5576f78282558e04a220dafcdb2b655f33ddc22de4e75"
+ },
  "doorlooptijd-tonen-reparatie-website": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "758bddc1fc573b116ebfa856fd343d861b9fbf958fdb48b36cac7b8f9782d84e"
@@ -60,8 +84,8 @@
   "sha256": "5c0ec06d8b78fbd2771dfab112c8c38dd4fc433210bd5a2b938c1cb08a7bbd2c"
  },
  "email-marketing-reparatiebedrijf-herinnering": {
-  "lastmod": "2026-11-12T19:08:05+01:00",
-  "sha256": "e3a7a5801d5c04d565a5252c522a1a55bcc13a00cafb924d85b5a4f79db31408"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "442af800818e8da0c01aa6082a38329dfece874ea682331296fa47430242f98a"
  },
  "facebook-advertenties-reparatiebedrijf": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -76,16 +100,16 @@
   "sha256": "39082daf3817229438083feb99842d6e5fb3d82a4efd8717c53cc59821e5de38"
  },
  "garantiebeleid-reparatiebedrijf-vertrouwen": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "d1820fa174250e680aa9dc61834e8a999fbb33453ff7d6e13f815e22bcfeb1cb"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "c1fed8c91b0ba54ae2d32f7ddc3b4432ca79af94f8d345511d6b8b5eb77239f9"
  },
  "gbp-categorie-keuze-multi-discipline-reparatiebedrijf": {
-  "lastmod": "2026-11-15T16:15:06+01:00",
-  "sha256": "c9a2ec04c5a79118a74fc3bd257d5585bdc0ce958e1602d4b1feb0eac8d32599"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "1b71134ae9e4af1423f0b1b79bf7ec51f430dcbbb53f75eb5b5cc82fe4bd7fb2"
  },
  "google-bedrijfsprofiel-reparatiebedrijf": {
-  "lastmod": "2026-11-12T19:08:05+01:00",
-  "sha256": "1d767dca128fa10df8f36b6c3cb5be075c3b6c14ac1997358b844b0e268be86a"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "1c66ad145e0d298b5b95fbf5b68fdd959ed4066aff29f376a713f750386054fb"
  },
  "google-bedrijfsprofiel-services-reparatiebedrijf": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -108,12 +132,12 @@
   "sha256": "6c9ac1f6758dc33b613983bf3e65a8a13ff553899fa19913fa640215b1a6a1a6"
  },
  "hoe-reparatiebedrijven-ai-inzetten-voor-groei": {
-  "lastmod": "2026-11-12T19:35:05+01:00",
-  "sha256": "1a718c3db75abd11353bbd96f18d4f1b322f777169c7d3e11dc6f419c83e18d8"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "c5f0a41b13128c6e919af45487781c5b3e96bc140ecaf24ec8a960593ece1a8e"
  },
  "hoe-reparatiebedrijven-meer-aanvragen-krijgen-via-google": {
-  "lastmod": "2026-11-12T19:35:05+01:00",
-  "sha256": "d561465310c91ee8c57ceef8b50a54a53c0f9aec6962cbe1762be28cf056ea8f"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "4e58e07715ead8f6da585d885cf2ef5ff2f9293bf92f8eeca428d6789d7c4b48"
  },
  "instagram-contentkalender-reparatiebedrijf": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -128,8 +152,8 @@
   "sha256": "2215d2597e75f7b2dc034d3b972523e49d8bde52adfdc079d6c61ef6e5794ce5"
  },
  "klantbehoud-reparatiebedrijf-vaste-klant": {
-  "lastmod": "2026-11-12T19:35:05+01:00",
-  "sha256": "dfc1e9058bba138f37cd860ec10f8db1383b1214c64c31a03845ece1dd05dd94"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "617f4355fc3e1feb86d36360164e10dff20bbd16a3d09164d6a361870edef356"
  },
  "klanten-motiveren-review-schrijven-reparatiebedrijf": {
   "lastmod": "2026-11-12T19:35:05+01:00",
@@ -144,32 +168,36 @@
   "sha256": "a3c052b59bdf3eb4b45290698b02ce1bac1247e4499ea026cab669c6297b5224"
  },
  "klanttevredenheid-meten-reparatiebedrijf-kpis": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "1775d84435f357c561c3c367d8fd0a97c62db20d7974bfb45271a1ed721fc54f"
+  "lastmod": "2026-12-16T04:48:11+01:00",
+  "sha256": "5d1d75e867024632ab6c8dd615d877cd0263151fb9388b6c594a2d14c4734f66"
  },
  "kosten-ai-automatisering-reparatiebedrijf-roi": {
   "lastmod": "2026-11-12T19:35:05+01:00",
   "sha256": "b874f402844c7847c9bcfa55da9591e5d6fd4a4d89f0b5bdc7858dc7ca0e8c6a"
  },
  "lead-opvolging-reparatiebedrijf-meer-klanten": {
-  "lastmod": "2026-11-12T19:35:05+01:00",
-  "sha256": "59fae8691f775d6cf3808fa10180fb30076ab93ca0cc35ad0b306b4b486d7a75"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "33c2fcc73c28330244eef4b3e5d8391b720ef9657430f201c5f9269d14391a08"
  },
  "leadgeneratie-reparatiebedrijf": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "c90db2bd0c2180d3c7ed3308c0c5f24b1b202a965e1d66a77779931cf381be59"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "b1e67a087e4e28d20a77b82c3c2ad3bb1919d906f894ceb1efbc4f1d62ad29c8"
  },
  "live-chat-of-ai-chatbot-reparatiebedrijf": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "a7f4aedb00bfe8c4e4ad1f35b34ae160110fe927d1204d39aaa526e7af10d06c"
  },
  "meer-google-reviews-reparatiebedrijf": {
-  "lastmod": "2026-11-15T16:15:06+01:00",
-  "sha256": "6483b56f32a799b028c8736c5a95deb2d8ab87eca0f995330cc9f62166268be5"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "38540cf427953626cf0972a08c9d101720210b2ec45c657058105910b3e4d622"
+ },
+ "merkspecialist-reparatie-specialisme-uitdragen": {
+  "lastmod": "2026-11-26T18:39:17+01:00",
+  "sha256": "af7c34cbbd749705c2e8b19f044d54a1f60231ce902a55a0129f498560469ff5"
  },
  "mond-tot-mondreclame-reparatiebedrijf": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "506aeb326e22e680e58f50d067e875fa9fd1991b0ff478dd4a79105ca157ae4b"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "620332788e5b109d9600ea564e56e11801905c5388125bffdf16f515c45c7aba"
  },
  "naamgeving-reparatiebedrijf-branding": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -188,12 +216,12 @@
   "sha256": "2aa636c8ec63462825c79f112e6a77304a7c2508949a517248a98c23cf80f307"
  },
  "no-shows-verminderen-reparatiebedrijf": {
-  "lastmod": "2026-11-12T19:35:05+01:00",
-  "sha256": "99c646a515e8d0e0cca1548854a268ff0fc1e4c10c2a02f91f7a34ef386567c1"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "4de0f9886f0c8559a90cc26d5b317d52a49e8c649bfb0fcfd2601d5d5e266731"
  },
  "offertes-reparatiebedrijf-meer-klussen": {
-  "lastmod": "2026-11-12T19:35:05+01:00",
-  "sha256": "ddfc4ccbc81761508d00abac1b7a25a11783f982d8aa090354aab902762ac512"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "8a30b04effe73afe9826eeb7f039da7769f936df2cc29c23cbb1a2e2894b381f"
  },
  "onderhoudsabonnement-aanbieden-reparatiebedrijf": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -204,24 +232,24 @@
   "sha256": "3b21447fccea6d510db07d4316497130caf703aae1241975483a0240187232c3"
  },
  "online-reputatie-reparatiebedrijf-beschermen": {
-  "lastmod": "2026-11-15T16:15:06+01:00",
-  "sha256": "f5f9b1101ec50ff75b1a58245812c9c9df6a2cfaab92959ea4ed882bd5cc270a"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "76c2e227f46662c1e604c379a425cbac77c8a99381df09e74a61ec028f5b5be9"
  },
  "prijzen-website-reparatiebedrijf": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "78d87c74a7a4c2174857205697cce75986a886e0273708b709dc4bc16f8125f1"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "d5ce04dbcf8f98d37b34e7d596cbbdcd2a49d60017def87d4993a92d0489b396"
  },
  "reactietijd-reparatie-eerste-uur": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "6d618b7ffe94ad43e9977a08083b285da81911d3bbfb0d57f4a5adcb46320463"
  },
  "reparatie-klantdossier-herhaalopdrachten": {
-  "lastmod": "2026-11-12T19:08:05+01:00",
-  "sha256": "32a8ab5f619659f046da2ce69b7af013a70ab90615c13f72436ba0755c267c73"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "90d98e64d20df7cc736e6998e4688690b3d56f4a5b7eb751348d10e49de36dc3"
  },
  "reparatie-leads-trieren-prioriteren-opvolging": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "c44c1c2e60367206c9023121a43b17d04ab16b80a362614d80ae876cd8b19188"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "7b93cc2c612c659aece591664e220c5e2d075c667f2f5a46148123b0725cd79c"
  },
  "reparatieai-vs-personeel": {
   "lastmod": "2026-11-12T19:35:05+01:00",
@@ -232,16 +260,16 @@
   "sha256": "fcc7a865cdd102371b338cc3c727e7ccd41bc73c93c03f1482046bb4a11d5a95"
  },
  "reparatiebedrijf-garantie-communiceren-klanten": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "a20dd98a0fbf2dfc00eddfe5a3d8b803c9f41e11ec8f0712c241c62172a781d1"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "0a063bd09ddb21a65383add6ccb44af43fb4603c8fb98d0df25df1210ad8706e"
  },
  "reparatiebedrijf-google-bedrijfsprofiel-optimaliseren": {
-  "lastmod": "2026-11-12T19:35:05+01:00",
-  "sha256": "70bac67d7bd6916434c30fe58bfe5d77dec40326d9491b52e760d46a287188ae"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "6f9a57c5423af33fb3b0f13d8bea35f60c3f8e2d0e52785d237e529062771878"
  },
  "reparatiebedrijf-pre-diagnose-efficiency": {
-  "lastmod": "2026-11-12T19:35:05+01:00",
-  "sha256": "080e965ca3449cdbc5bd6f36c40b1e4e17703d19246764b46b230fa36077fe0b"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "f102ed8c642e463b5bfb2625b0cb456469163cfcc35b47855f06b8dbfe88fc81"
  },
  "reparatiebedrijf-vindbaar-chatgpt-ai-search": {
   "lastmod": "2026-11-15T16:15:06+01:00",
@@ -256,12 +284,12 @@
   "sha256": "20b3e4c4fad24fb360a3e2f99f431a53ff46717abad71945075904935798eec6"
  },
  "reparatiekosten-communiceren-klant": {
-  "lastmod": "2026-11-12T19:08:05+01:00",
-  "sha256": "9dc9d3057c1fbd152948a4eded735c63ee63a300ab0e0e95853fc54e3b04fbb8"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "64ad291d1098cf6f2095e55eb28fa868a8816fc123024385543ebe94c04b543f"
  },
  "reparatiewebsite-aanvraagmachine": {
-  "lastmod": "2026-11-12T19:08:05+01:00",
-  "sha256": "9f1fcd1b540f1988b787a9dd6cbe76f9e1e32a441e5f71ee0285e52618a4db32"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "afcc8abc9c8032de7309d98990afc7146a3b7a387b6744b0400573a04787326e"
  },
  "review-hardware-reparatiebedrijf-nfc-qr-sticker": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -292,44 +320,56 @@
   "sha256": "7bc129755325020d1e9753c2e096d74796e3706263fd1ed522cb2cf1a2fda00f"
  },
  "samenwerken-als-reparatiebedrijf-partners": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "76cdd8d70938ecafb68090b50b8f7ad4579681377fd60c780752d77dd3e770e3"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "de9538907b0b10be737a8ca7ea2bce26b8607dde78353a851c44b7a0af6db85d"
+ },
+ "schema-markup-reparatiebedrijf-service-uren": {
+  "lastmod": "2026-12-02T01:11:47+01:00",
+  "sha256": "8af43a312e753eda68b084eb38dec70d15ebc7386bc7ec6a11b37317404bffdf"
  },
  "seizoensmarketing-reparatiebedrijf": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "a2296c5f94be11875efd88c3f43189f9f0600be5367e9f83f04624064cdf70e8"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "56d0c36415bca74f63ed8570f6ffcbb75c3c6790f41d97dad91ae0400635d289"
  },
  "social-media-reparatiebedrijven-online": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "4fa844f1c99e60c7801825db251c125ca8c5532c541f78544c598e5529d182ac"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "ba7225b39205f78b66234413dec5ca95d0bebb426bc769a0f8199e69014bca88"
  },
  "social-media-voor-monteurs": {
   "lastmod": "2026-11-12T19:08:05+01:00",
   "sha256": "fa93d0fe8f4293b70dde94f92076914909b571620d963e547ff800b4e286e73b"
  },
  "specialiseren-reparatiebedrijf-nichemarketing": {
-  "lastmod": "2026-11-12T19:35:05+01:00",
-  "sha256": "24d379f5c96ae6b9c76ae3bec081dbcc0847a9cb8b024a01b8fd81850b94159d"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "2a550dc19ccbbc3e72bb409e5ee9912a59b0706d30b400992149c1b48e7a0e35"
  },
  "spoedtarief-reparatiebedrijf-toeslag-automatisch": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "80ce2a8e4a7482850bfaf41c4ab92adbeafa7956983c110ec47aedde830f314c"
  },
  "stadspaginas-reparatiebedrijf-lokale-vindbaarheid": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "250ae35233f9b25436904732c6efc03ce996b167c7e0f9e22db332289695a69d"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "8eab212c3afd6681124198f02bfe9e3923bbc2ded6d6babf7e407d5fd66cb90e"
  },
  "stadspaginas-reparatiebedrijf-per-discipline": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "28750c97faed9ae5721c2e663574cab7d11f536b82cd72042ff6a84d82a07a36"
  },
  "statusupdates-reparatiebedrijf-klanten": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "e3bc289a781d8a0343efcd521adeff5166d7da2e2def639f7a9cad9d83e75818"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "0f40b52ad1dd4b306d23f9d87f9176e51aa67281459cf0daedd61f9a8750ad95"
+ },
+ "storingspiek-opvangen-zonder-telefoniste-inhuren": {
+  "lastmod": "2026-12-21T01:44:49+01:00",
+  "sha256": "8637f76f733b0160273bddde048dc74d217453ae822efef0e66a4bd355975971"
+ },
+ "terugbelverzoek-inplannen-ai-telefonist": {
+  "lastmod": "2026-12-09T03:53:43+01:00",
+  "sha256": "3af4eb85e39ced0e3f834ab43fe80432ec604492cd72e3f6b311edbe1da8bf33"
  },
  "terugkerende-klanten-reparatiebedrijf": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "10c8e34e14f78851fdcf86571053af97d7d135abcee5fc6bc0e110160d2ab718"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "cdba27f8b799cde72f1658b10c7c62537fca80fcd3f111a9968095766df35cac"
  },
  "tiktok-voor-reparatiebedrijven": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -338,6 +378,10 @@
  "voice-ai-callcenter-hybride-reparatiebedrijf": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "ee2777e4738d3a929d3fafdbc1b7328411db1defb403d48410eee9e7adbb7ad6"
+ },
+ "voice-ai-meertalig-reparatiebedrijf-storingspiek": {
+  "lastmod": "2026-11-26T18:39:17+01:00",
+  "sha256": "38f83670f42e4ab38b4cfd3e95d27f1a87cc8ae90fadc8a1bd4a79e9515baacf"
  },
  "voice-ai-scripts-reparatiebedrijf-intake": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -356,8 +400,8 @@
   "sha256": "5e2f0059b149033519a4a552c6e8ced8f8bbde4d09022c18a7c0f59a0941c389"
  },
  "wat-is-chatgpt-hoe-gebruik-je-het-als-reparatiebedrijf": {
-  "lastmod": "2026-11-12T19:08:05+01:00",
-  "sha256": "9658d7c1f0024d4e45f79cfc1e5d9dd73fded7f5f664fa51ec623528d168665d"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "5f81d4581cb4ac4a0b3fb10bfa26ecabd1bc7c3799a6c26328b1cd48132dcded"
  },
  "wat-moet-reparatiebedrijf-chatbot-kunnen": {
   "lastmod": "2026-11-15T16:03:54+01:00",
@@ -368,24 +412,28 @@
   "sha256": "f16f4eb3b14d0fd2e801934f210237c554675f668443eb1e3ac7607cff77bf30"
  },
  "werkplaats-software-reparatiebedrijf-5-systemen-vergeleken": {
-  "lastmod": "2026-11-15T16:15:06+01:00",
-  "sha256": "bfb66251818963f3f03eecc42163680d76f12ffa5e058b6c3fbf1e1525ed7052"
+  "lastmod": "2026-12-18T01:01:39+01:00",
+  "sha256": "0bca7fde8293aee1f4dce3a59c9a1731f9b177ab378964ec24b4358bc91f9058"
  },
  "werkspot-alternatief-reparatiebedrijf": {
-  "lastmod": "2026-11-15T16:03:54+01:00",
-  "sha256": "235edc0219adea95d5f8f97ece13e2bdc22e78db50a4aa843eedee29c7ccb02c"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "38fed58109f64121233a87eb20c45d234338ad6b52884c039bde42ffab17d955"
  },
  "whatsapp-chatbot-reparatiebedrijf-avondstoringen": {
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "4c4194fc1d347aef6d2a905554dcf1217af7ab93d09aac6da9871072702a8c73"
  },
+ "whatsapp-flow-reparatiebedrijf-storing-tot-review": {
+  "lastmod": "2026-11-25T03:34:35+01:00",
+  "sha256": "2bf9cd790bbd701c8175d6b12e85232e97c72a77c21c99fe39995833fd4afca0"
+ },
  "whatsapp-herinneringen-reparatie-afspraken": {
-  "lastmod": "2026-11-12T19:08:05+01:00",
-  "sha256": "b84d1faad80ab5f0028f953b9b041b61006bb0dc60d607caed2f9cb271a8f0ac"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "feaaeee3d99b83c2af3159746c2237eb1c74e15234c7ed7f9c2635dc8c6b5210"
  },
  "whatsapp-zakelijk-reparatiebedrijf": {
-  "lastmod": "2026-11-12T19:08:05+01:00",
-  "sha256": "6bcd97e83db62eb28147f13af5262ee246197315a7bbbfb7beb2b432d288de97"
+  "lastmod": "2026-11-20T16:03:41+01:00",
+  "sha256": "63a6f37324b6eed12118870bbe32026121f6abbe8c3945b98e236796700409c7"
  },
  "workflow-automatisering-reparatiebedrijf-meerdere-medewerkers": {
   "lastmod": "2026-11-15T16:03:54+01:00",
