@@ -2,92 +2,161 @@
 title: "Onderhoudsabonnement aanbieden als reparatiebedrijf"
 slug: onderhoudsabonnement-aanbieden-reparatiebedrijf
 date: "2026-07-10"
-excerpt: "Eenmalige reparaties maken je omzet onvoorspelbaar. Zo bouw je een onderhoudsabonnement dat witgoed-klanten twee keer per jaar automatisch terughaalt."
+excerpt: "Een onderhoudsabonnement aanbieden als reparatiebedrijf: 2 pakketten, een prijs vanaf je eigen tijd, een pagina op je website en een vaste jaarcyclus."
 image: "/images/blog/onderhoudsabonnement-aanbieden-reparatiebedrijf.jpg"
 authorSlug: "tim-van-der-lee"
-tags: ["Automatisering", "WhatsApp"]
+tags: ["Herhaalklussen", "Planning"]
 cluster: "automatisering"
+updated: "2026-12-28"
 ---
 
-Een sportschool verkoopt geen losse trainingen. Niet omdat niemand een losse training zou kopen, maar omdat je op losse verkopen geen bedrijf kunt bouwen. Het abonnement maakt de omzet voorspelbaar, en de klant blijft, omdat blijven makkelijker is dan opzeggen.
+Een onderhoudsabonnement aanbieden als reparatiebedrijf betekent dat klanten een vast bedrag per jaar betalen voor een vaste onderhoudsbeurt aan hun apparaat, met een paar duidelijke afspraken over wat er bij een storing gebeurt. Voor jou levert dat werk op in de rustige maanden, een planning die je maanden vooruit kent en klanten die bij de volgende storing niet eerst gaan zoeken, maar jou bellen. Voor de klant betekent het een apparaat dat beter onderhouden wordt en één nummer dat ze kennen. Het werkt alleen als je het klein houdt: 1 of 2 pakketten, een vaste prijs, een pagina op je website waar iemand zich zonder telefoontje aanmeldt en [automatische herinneringen voor reparateurs](/automatisering), zodat de jaarlijkse beurt niet van jouw geheugen afhangt.
 
-Vergelijk dat met de gemiddelde reparatiewerkplaats. Elke klus begint bij nul: een klant met een kapotte wasmachine vindt je via Google, jij repareert, de klant betaalt en verdwijnt. Volgende maand begint de jacht opnieuw. Terwijl er in je systeem honderden mensen staan die al weten dat je goed werk levert. Je klantenbestand is eigenlijk een abonnementenbestand dat nog niet weet dat het dat is. Een onderhoudsabonnement plus [workflow automatisering voor reparateurs](/automatisering) maakt daar terugkerende omzet van, zonder dat jij er een verkoper of een belteam voor hoeft te worden.
+**In het kort:**
 
-## Waarom eenmalige reparaties je duurste verdienmodel zijn
+- Begin met 1 apparaatgroep waar een beurt echt iets doet, zoals warmtepompdrogers, vaatwassers of koffiemachines.
+- Houd het bij 2 pakketten: een jaarlijkse beurt, en een beurt plus voorrang bij storing.
+- Reken de prijs uit vanaf je eigen tijd per beurt en je rijtijd, niet vanaf wat een ander vraagt.
+- Zet het abonnement op een eigen pagina op je website, met een aanmeldformulier.
+- Laat herinneringen, planning en verlenging door je systeem lopen.
 
-Elke eenmalige klus draagt zijn eigen acquisitiekosten: de vindbaarheid, de reviews, de offerte, het heen-en-weer-appen voordat er iets geboekt is. Die investering verdien je terug op één factuur, en daarna is de klant weg. Niet ontevreden, gewoon weg. Tot het volgende apparaat stukgaat en de hele funnel opnieuw begint, hopelijk weer bij jou.
+## Wat een onderhoudsabonnement wel en niet is
 
-Dat is dubbel zonde, want juist bij apparaten is er een natuurlijke reden om terug te komen. Uit een recent haalbaarheidsonderzoek in opdracht van Rijkswaterstaat (Witgoed Brigade en Tappr, november 2025) blijkt hoe groot de rek is: volgens fabrikanten varieert de levensduur van witgoed van een paar maanden tot twintig jaar, vrijwel volledig afhankelijk van gebruik en onderhoud. In hetzelfde onderzoek beschrijft een producent een casus waarbij bijna 700 vaatwassers vervangen zouden worden terwijl ze alleen vervuild waren. Vertaald naar jouw werkplaats: een jaarlijkse of halfjaarlijkse check is geen bijzaak, het is doorgaans de goedkoopste manier om apparaten in leven te houden. Iemand moet die check alleen wél organiseren. Dat kan de consument zelf zijn (gebeurt zelden), of jij, met een abonnement.
+Een onderhoudsabonnement is een afspraak over terugkerend werk. De klant betaalt vooraf, jij komt op een vast moment langs of de klant brengt het apparaat op een vast moment, en je doet een vaste lijst handelingen. Het is geen verzekering: een kapotte motor valt er niet onder, tenzij je dat zelf afspreekt en in de prijs verwerkt.
 
-## Wat er in een onderhoudsabonnement zit
+Dat onderscheid zet je overal neer: op je site, op de bevestiging en in je voorwaarden. Een klant die denkt dat alles vergoed wordt, is bij de eerste grote reparatie een boze klant. Schrijf daarom op 1 regel wat er wel in zit en op 1 regel wat er niet in zit.
 
-Houd het simpel. Een abonnement dat je in één adem kunt uitleggen, verkoopt zichzelf; een menukaart met zes tiers niet. Een werkbare basis voor een reparatiebedrijf in witgoed of elektronica:
+### Wat het jou oplevert
 
-Een vaste periodieke beurt, één of twee keer per jaar: reinigen, ontkalken, filters en slangen nalopen, één apparaat of een setje (wasmachine, droger, vaatwasser). Daarbovenop voorrang bij storingen, want dat is voor de klant het echte comfort. En een zichtbaar voordeel, bijvoorbeeld geen voorrijkosten of korting op onderdelen. Reken als voorbeeld met een tientje per maand voor een twee-apparaten-abonnement: concreet genoeg om aan de balie uit te spreken, laag genoeg om geen bedenktijd op te roepen. De precieze prijs bepaal jij op basis van je uurtarief en rijafstanden; het punt is dat er één helder bedrag staat.
+- Werk dat je zelf inplant, ook in maanden waarin het stil is.
+- Een vast contactmoment per jaar, waarbij je het apparaat ziet voordat het stukgaat.
+- Klanten die je kennen en bij een storing als eerste jou bellen.
+- Een bedrag dat aan het begin van het jaar binnenkomt in plaats van per klus.
 
-Belangrijk verschil met garantie: garantie belooft herstel als er iets misgaat, een abonnement voorkomt dat het misgaat. Dat onderscheid is precies wat je aan de balie uitlegt.
+Hoe je klanten na de eerste klus vasthoudt, ook zonder abonnement, lees je in [van eenmalige klant naar vaste klant](/blog/klantbehoud-reparatiebedrijf-vaste-klant). Het abonnement is daar de meest vaste vorm van.
 
-## Het verkoopmoment dat je nu laat lopen
+## Voor welke apparaten en klanten het werkt
 
-Hetzelfde Rijkswaterstaat-onderzoek benoemt het moment ná een reparatie als een van de krachtigste contactmomenten die er bestaan: de klant heeft net gezien dat jij zijn apparaat hebt gered, het vertrouwen is op zijn hoogst, en het onderwerp onderhoud ligt al op tafel. Je hoeft er geen pitch van te maken. Eén zin volstaat: "Als ik hem elk jaar even nakijk, gebeurt dit waarschijnlijk niet nog een keer. Zal ik dat vastleggen?" Wie op dat moment ja zegt, zegt geen ja tegen een contract maar tegen minder gedoe.
+Niet elk apparaat heeft onderhoud nodig. Een magnetron maak je schoon, maar daar betaalt niemand een jaarbedrag voor. Kijk naar apparaten waarbij een beurt het verschil maakt in storingen.
 
-![Onderhoudskaart en telefoon met boekingsbevestiging op een keukenaanrecht](/images/blog/onderhoudsabonnement-aanbieden-reparatiebedrijf-2.jpg)
+### Apparaten met een duidelijke beurt
 
-De valkuil zit in wat er daarna gebeurt. Een abonnement dat in een la belandt, is een belofte zonder benen. De klant vergeet het, jij vergeet het, en na een jaar is er niets gebeurd behalve één incasso met een vraagteken erboven. Daarom is de opvolging belangrijker dan de verkoop, en die opvolging kun je volledig [automatiseren via cyclus-opvolging](/automatisering).
+1. Warmtepompdrogers: condensor en filters reinigen, afvoer controleren.
+2. Vaatwassers: filters, sproeiarmen, afvoerslang en ontkalken.
+3. Volautomatische koffiemachines: ontkalken, zetgroep reinigen, pakkingen vervangen.
+4. Wasmachines: pompfilter, zeepbak, deurrubber en een controle van de slangen.
 
-## De WhatsApp-flow die het abonnement draaiend houdt
+Kies er 1 om mee te beginnen, liefst het apparaat waar je nu al de meeste klussen aan doet. Dan ken je de beurt, weet je hoe lang die duurt en heb je al klanten die je kunt vragen.
 
-De flow is de motor onder het abonnement. Eén keer inrichten, daarna draait hij per klant vanzelf.
+### Klanten die er iets aan hebben
 
-### Stap 1: het klantdossier als trigger
+Een gezin van 5 dat elke dag droogt, heeft meer aan een jaarlijkse beurt dan iemand die alleen woont. Een klein kantoor met een koffiemachine die de hele dag draait, of een kapsalon met een wasmachine voor handdoeken, merkt een dag zonder apparaat direct in het werk. Wie al 2 keer bij je is geweest voor hetzelfde apparaat, is de eerste die je het abonnement aanbiedt. In een [crm voor reparatiebedrijven](/crm) zet je die klanten in 1 lijst: apparaat, aantal klussen en de datum van de laatste.
 
-Alles hangt aan twee velden per klant: welk apparaat, en wanneer de laatste beurt was. Staat dat in een [crm voor reparatiebedrijven](/crm), dan weet het systeem zelf wie er deze maand aan de beurt is. Zonder die data-laag is elke flow giswerk.
+## Twee pakketten, niet vijf
 
-### Stap 2: de uitnodiging op het juiste moment
+Hoe meer keuze, hoe langer een klant twijfelt. Twee pakketten is genoeg: een basis en een uitgebreide variant.
 
-De klant krijgt via WhatsApp een kort bericht: het apparaat is toe aan zijn periodieke beurt, kies een van deze twee momenten via de link. WhatsApp en niet e-mail, omdat je klanten daar al zitten en berichten er vrijwel altijd gelezen worden; via WhatsApp Business met een agenda-koppeling wordt antwoorden boeken. E-mail blijft prima als bevestiging en naslag ernaast.
+Voorbeeld: voor warmtepompdrogers kies je Basis €89 per jaar en Plus €149 per jaar. Dit zijn verzonnen bedragen die je vervangt door je eigen.
 
-### Stap 3: één reminder, niet vijf
+| Pakket | Wat erin zit | Voorbeeldprijs |
+|---|---|---|
+| Basis | 1 beurt per jaar | €89 per jaar |
+| Plus | Beurt en voorrang | €149 per jaar |
 
-Geen reactie na een paar dagen? Eén vriendelijke herinnering via [automatische herinneringen voor reparateurs](/automatisering). Daarna stilte tot de volgende cyclus. Een abonnee is geen lead die je moet najagen; het volgende contactmoment komt vanzelf.
+Bij Plus spreek je voorrang af, bijvoorbeeld een afspraak binnen 2 werkdagen na een storingsmelding en geen voorrijkosten bij die storing. De reparatie zelf en de onderdelen reken je gewoon. Kies een termijn die je in je drukste week ook haalt: een belofte die je 1 keer mist, kost je meer vertrouwen dan ze opleverde.
 
-### Stap 4: boeking, bevestiging en de beurt zelf
+### Maand of jaar
 
-De klant kiest een slot, dat valt direct in je werkplanning, en de bevestiging plus dag-van-tevoren-reminder gaan automatisch. Na de beurt sluit de flow af met een bedankje en een reviewverzoek, het moment waarop [reviews verzamelen](/reviews) het minste moeite kost. Zo levert elke abonnementsronde ook nog sterren op die nieuwe eenmalige klanten binnenhalen, die je vervolgens weer een abonnement aanbiedt. De cirkel voedt zichzelf.
+Een jaarbedrag is voor jou eenvoudiger: 1 betaling, 1 factuur, 1 verlengmoment. Een maandbedrag voelt voor de klant lichter, maar geeft jou 12 betalingen per klant om te volgen. Begin met een jaarbedrag en bied maandelijks betalen pas aan als klanten erom vragen.
 
-## Twee berichten die je kunt kopiëren
+## Rekenvoorbeeld: zo bepaal je de prijs
 
-**De cyclus-uitnodiging:** "Goedemorgen [naam], de [apparaat] is weer toe aan zijn periodieke beurt uit je onderhoudsabonnement. Ik heb twee momenten vrijgehouden: [optie 1] of [optie 2]. Kies hier wat uitkomt: [link]. Groet, [bedrijfsnaam]"
+Begin bij je eigen tijd, niet bij wat een ander vraagt.
 
-**De heractivatie (voor klanten van vóór het abonnement):** "Hoi [naam], we hebben in [maand, jaartal] je [apparaat] gerepareerd. Met een jaarlijkse beurt voorkom je dat soort storingen meestal; onze abonnees krijgen die automatisch, met voorrang bij storingen. Iets voor jou? Antwoord JA en ik stuur je de details."
+Rekenvoorbeeld met ronde getallen: een beurt aan een droger kost je 45 minuten bij de klant en 30 minuten rijden, samen 75 minuten. Reken je intern met €60 per uur, dan kost de beurt je €75 aan tijd. Daar komt €10 aan kleine materialen bij, zoals een filter of reiniger. Je kostprijs is €85.
 
-Kort, concreet, met een uitweg. En stuur ze alleen naar mensen die al klant zijn; zo blijft het een servicebericht in plaats van reclame.
+Vraag je €89 per jaar voor Basis, dan verdien je aan de beurt zelf weinig. Dat is geen probleem zolang je weet waarom je het doet: de beurt is de reden dat je elk jaar bij die klant over de vloer komt. Stel dat 1 op de 5 beurten een reparatie oplevert van gemiddeld €150 aan werk. Bij 40 abonnementen zijn dat 8 extra klussen per jaar.
 
-## De rekensom
+### Plan je beurten in rondes
 
-Stel: je hebt 600 klanten in je systeem van de afgelopen jaren, en de heractivatie plus het balie-moment leveren in jaar één 150 abonnees op een tientje per maand op. Dat is € 18.000 per jaar aan voorspelbare omzet, nog vóór de losse reparaties die deze klanten sowieso bij je blijven boeken omdat je nu twee keer per jaar in hun keuken staat.
+Neem hetzelfde rekenvoorbeeld en plan 4 beurten op een ochtend in dezelfde postcode. Dan zakt de rijtijd per beurt van 30 naar 10 minuten, en je kostprijs van €85 naar ongeveer €65. Zo wordt ook het Basispakket winstgevend. Vraag klanten daarom bij het aanmelden niet om een datum, maar om een voorkeur voor ochtend of middag. De dag kies jij, op basis van je route.
 
-Daar staat de investering in het [klantcommunicatie automatiseren](/automatisering) tegenover; [wat kost ai voor reparatiebedrijven](/tarieven) zet die bedragen op een rij. De vergelijking valt snel in jouw voordeel uit: een handvol abonnees dekt de maandkosten, de rest is marge en rust in je planning.
+## Je onderhoudsabonnement op je website
 
-Onderhoudsklanten vlakken bovendien de stille maanden af, precies het effect dat we eerder beschreven in [het stuk over seizoensdips](/blog/seizoensmarketing-reparatiebedrijf): jij bepaalt wanneer de beurten ingepland worden, dus jij bepaalt waar het rustige seizoen blijft.
+Een abonnement dat alleen aan de balie bestaat, verkoopt alleen aan de balie. Zet het daarom op je website, op een eigen pagina. Klanten die na een reparatie kijken wat je nog meer doet, en mensen die zoeken naar een onderhoudsbeurt voor hun apparaat, komen daar terecht.
 
-En de tijd die het kost? Vrijwel nul. De [automatische opvolging](/automatisering) verstuurt, herinnert, boekt en bevestigt terwijl jij gewoon repareert. De contactmomenten na de klus, waarover we eerder schreven in [het nazorg-draaiboek](/blog/nazorg-reparatiebedrijf-herhaalklussen-contactmomenten), krijgen met een abonnement een vast ritme in plaats van een losse actie per klant.
+### Website: onderhoudsabonnement op een eigen pagina
 
-## Zelf bouwen of laten draaien?
+Op die pagina staan 5 dingen:
 
-Je kunt dit zelf opzetten: WhatsApp Business API, een crm systeem met apparaat-velden, een agenda-koppeling en een paar avonden bouwen. Wil je het liever aan de kant hebben staan terwijl jij in de werkplaats staat, dan richt ReparatieAI dit als geheel in: het abonnement-sjabloon, de cyclus-flow, de reminders, de heractivatie en het reviewverzoek, gekoppeld aan je eigen agenda en klantenbestand.
+1. Voor welk apparaat het abonnement is.
+2. Wat er in de beurt gebeurt, in 5 of 6 punten.
+3. De 2 pakketten met de prijs per jaar.
+4. Wat er niet in zit.
+5. Een knop om je aan te melden.
 
-Wil je eerst zien hoeveel terugkerende omzet er nu in je klantenbestand slaapt? Vraag de [gratis ai scan voor reparatiebedrijven](/gratis-scan) aan. Jij repareert, wij regelen de rest. En net als bij die sportschool geldt: het abonnement is niet de truc, de continuïteit is de truc. Jij bent alleen de eerste in je regio die hem ook voor reparaties inzet.
+Zet de prijs er gewoon op. Hoe je prijzen op je site toont zonder klanten af te schrikken, lees je in [prijzen tonen op je reparatiewebsite](/blog/prijzen-website-reparatiebedrijf). Een klant die het bedrag niet ziet, belt of mailt, en dat is precies het werk dat je wilt voorkomen.
 
-<div class="container"><div class="row justify-content-center"><div class="col-lg-10 col-xl-8 mx-auto"><p class="lees-ook my-5 px-4 py-3 rounded-3 fs-6 text-dark" style="background-color: rgba(193, 255, 114, 0.18);"><strong class="text-dark">Lees ook:</strong> <a href="/blog/bedrijfssoftware-overstappen-reparatiebedrijf" class="text-dark fw-semibold">Bedrijfssoftware overstappen: 3 valkuilen voor reparateurs</a> →</p></div></div></div>
+### Aanmelden zonder telefoontje
+
+Het aanmeldformulier vraagt alleen wat je voor de eerste beurt nodig hebt: naam, adres, telefoonnummer, merk en type van het apparaat en een foto van het typeplaatje. Na het aanmelden krijgt de klant een bevestiging met het pakket, de prijs en de maand van de eerste beurt. Een [ai chatbot voor reparatiebedrijven](/chatbot) kan vragen over het abonnement op die pagina beantwoorden met dezelfde tekst als op de pagina, ook buiten je openingstijden.
+
+## De jaarcyclus automatiseren
+
+Een abonnement draait op afspraken die elk jaar terugkomen. Doe je dat uit je hoofd, dan vergeet je er na een jaar of 2 een paar, en een vergeten beurt is een klant die niet verlengt. Met [workflow automatisering voor reparateurs](/automatisering) zet je de cyclus één keer klaar:
+
+1. **6 weken voor de beurt:** een WhatsApp-bericht met 2 of 3 voorgestelde tijden in de week dat je in die wijk bent.
+2. **2 dagen voor de afspraak:** een herinnering met het tijdvak en de vraag om het apparaat vrij te maken.
+3. **Na de beurt:** een kort verslag van wat je deed en wat je zag, op de klantkaart.
+4. **4 weken voor het einde van het jaar:** de verlenging, met de prijs voor het nieuwe jaar.
+5. **Geen reactie na 2 weken:** 1 herinnering, en daarna bel je zelf.
+
+Hoe je zo'n bericht na een klus ook gebruikt om onderhoud aan te bieden aan klanten zonder abonnement, staat in [onderhoud aanbieden per e-mail na een droger-reparatie](/blog/cross-sell-email-reparatiebedrijf-droger-onderhoud).
+
+### Wat er op de klantkaart staat
+
+Per abonnee zie je het pakket, de startdatum, de datum van de laatste beurt, wat je zag en wanneer de volgende is. Belt een abonnee met een storing, dan ziet wie opneemt meteen dat het om een Plus-klant met voorrang gaat.
+
+## Wat je per kwartaal meet
+
+Vier getallen zijn genoeg:
+
+- **Actieve abonnementen** aan het eind van het kwartaal.
+- **Verlengingen:** hoeveel van de aflopende abonnementen werden verlengd.
+- **Beurten op tijd:** hoeveel beurten je deed in de maand dat ze gepland stonden.
+- **Extra klussen uit beurten:** hoeveel reparaties volgden uit wat je tijdens een beurt zag.
+
+Voorbeeld: je begint in januari met 20 abonnees, eind maart zijn het er 28 en je deed 26 van de 28 beurten in de geplande maand. Dan loopt de planning. Daalt het aantal verlengingen, bel dan 5 klanten die stopten en vraag waarom. Vaak hoor je het in 2 zinnen, bijvoorbeeld: te duur, of de beurt kwam te laat.
+
+## Vier fouten die je voorkomt
+
+1. **Te veel pakketten.** Bij 3 of meer twijfelt de klant langer en belt eerst met vragen.
+2. **Onduidelijk wat er niet in zit.** Schrijf het op de pagina en op de bevestiging.
+3. **Voorrang die je niet waarmaakt.** Kies een termijn die je ook in je drukste week haalt.
+4. **Geen voorwaarden.** Leg looptijd, opzeggen en prijsaanpassing vast en laat die tekst checken door een jurist of je brancheorganisatie. Voor abonnementen met consumenten gelden regels over looptijd en opzeggen; dit is geen juridisch advies.
 
 ## Veelgestelde vragen
 
-**Mag ik bestaande klanten zomaar via WhatsApp benaderen?**
-Voor bestaande klanten geldt een servicebericht over een dienst die ze bij je afnamen als normaal klantcontact; vraag bij nieuwe klanten standaard toestemming voor updates via WhatsApp tijdens de klus of op de werkbon. Koude adressen die nooit klant waren benader je niet via WhatsApp.
+### Hoeveel abonnees heb ik nodig voordat het de moeite waard is?
 
-**Kannibaliseert een abonnement mijn losse reparatie-omzet niet?**
-Nee, het verschuift hem naar voren. Onderhoud voorkomt vooral de storingen die anders bij een concurrent of in de vervangingsaankoop waren beland. En wie een abonnement heeft, boekt zijn overige reparaties doorgaans ook gewoon bij jou; je wordt het vaste adres.
+Reken het uit met je eigen getallen. In het rekenvoorbeeld leveren 40 abonnees 40 beurten en ongeveer 8 extra klussen per jaar op. Met 10 abonnees leer je vooral hoe de cyclus loopt. Begin daar en breid uit.
 
-**Werkt dit ook voor een klein of startend bestand?**
-Ja, alleen langzamer. Met 100 klanten en dezelfde verhoudingen begin je rond de 25 abonnees. Belangrijker: vanaf nu groeit elk balie-moment je bestand, dus hoe eerder de flow staat, hoe groter het effect over twee jaar.
+### Kan ik het abonnement ook aan nieuwe klanten verkopen?
+
+Ja, maar het gaat makkelijker bij klanten die je al kennen. Wie net een reparatie had, weet hoe je werkt. Bied het abonnement aan in het bericht na de klus, met een link naar de pagina.
+
+### Wat als een abonnee midden in het jaar wil stoppen?
+
+Dat leg je vast in je voorwaarden. Laat die checken en zet in gewone woorden op je pagina wat er gebeurt bij opzeggen.
+
+### Moet ik de beurt bij de klant thuis doen?
+
+Niet altijd. Een koffiemachine kan de klant brengen. Bij een ingebouwde vaatwasser of een droger op zolder ga je langs. Kies het per apparaat en zet het op je pagina.
+
+### Wat doe ik als ik tijdens een beurt een groter mankement zie?
+
+Vertel het de klant ter plekke, noteer het op de klantkaart en maak een aparte afspraak of offerte. De beurt is de beurt; een reparatie reken je los.
+
+## Volgende stap
+
+Kies deze week 1 apparaat, schrijf de 2 pakketten op en reken de prijs uit met je eigen uurtarief en rijtijd. Daarna maak je de pagina. Wil je eerst weten hoe je huidige website ervoor staat? [Doe de gratis scan](/gratis-scan) voor een overzicht van de verbeterpunten.
