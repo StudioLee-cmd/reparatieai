@@ -7,6 +7,10 @@
   "lastmod": "2026-11-15T16:03:54+01:00",
   "sha256": "eff0ca5b1d47e6a86e42ecfe86338ad15ae287212b9d3e2e2fcf94bcd9f2bb44"
  },
+ "ai-telefonist-buiten-kantooruren-grenzen": {
+  "lastmod": "2026-12-30T07:31:45+00:00",
+  "sha256": "35e6bd2cc18c93731c0ebfa4d3e82965585abcb84d8946dfef12f0d7a010416b"
+ },
  "ai-telefoniste-voor-monteurs": {
   "lastmod": "2026-11-12T19:35:05+01:00",
   "sha256": "753ac7fff3a8379acc7373d738235931476434306c9935c48ab5c4bf086e0e58"
@@ -224,7 +228,7 @@
   "sha256": "8a30b04effe73afe9826eeb7f039da7769f936df2cc29c23cbb1a2e2894b381f"
  },
  "onderhoudsabonnement-aanbieden-reparatiebedrijf": {
-  "lastmod": "2026-12-28T03:32:21+00:00",
+  "lastmod": "2026-12-28T04:32:27+01:00",
   "sha256": "9d908e9d18804361272753ba66147ed7addc637264e040a902d1fcd1051717be"
  },
  "online-gevonden-reparatiebedrijf-seo": {
@@ -234,6 +238,10 @@
  "online-reputatie-reparatiebedrijf-beschermen": {
   "lastmod": "2026-11-20T16:03:41+01:00",
   "sha256": "76c2e227f46662c1e604c379a425cbac77c8a99381df09e74a61ec028f5b5be9"
+ },
+ "personal-branding-eigenaar-reparatiebedrijf": {
+  "lastmod": "2026-12-30T07:31:45+00:00",
+  "sha256": "1abd7bbec066a3846502bc6dd34b6c1b7b0b475a34893f04addfd8ff9c438582"
  },
  "prijzen-website-reparatiebedrijf": {
   "lastmod": "2026-11-20T16:03:41+01:00",

@@ -1,0 +1,18 @@
+{
+  "ai-telefonist-buiten-kantooruren-grenzen": {
+    "cover": "last",
+    "position": "right",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "inline"
+  },
+  "personal-branding-eigenaar-reparatiebedrijf": {
+    "cover": "first",
+    "position": "left",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "inline"
+  }
+}
