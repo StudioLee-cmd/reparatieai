@@ -14,5 +14,13 @@
     "related": "after",
     "summary": "first",
     "table": "inline"
+  },
+  "whatsapp-herinneringen-reparatie-afspraken": {
+    "cover": "left",
+    "position": "wide",
+    "quote": "wide",
+    "related": "after",
+    "summary": "first",
+    "table": "wide"
   }
 }
